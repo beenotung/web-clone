@@ -23,6 +23,7 @@ function getBrowser(): Promise<Browser> {
     await new Promise<void>((resolve, reject) => {
       let child = spawn('npx', ['playwright', 'install', 'chromium'], {
         stdio: 'inherit',
+        shell: true,
       })
       child.on('close', code => {
         if (code === 0) resolve()
