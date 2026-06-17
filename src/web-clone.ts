@@ -136,6 +136,7 @@ let resourceExtnameList = [
   '.jpg',
   '.webp',
   '.webm',
+  '.wasm',
   '.gif',
   '.mp3',
   '.mp4',
